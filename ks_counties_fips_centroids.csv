@@ -1,0 +1,28 @@
+fips,county,state,state_abbr,lat,lon,region,annual_precip_mm,et0_mm,gdd,frost_free_days
+20161,Riley,Kansas,KS,39.3,-96.7,Northeast / Flint Hills,800,1100,2800,170
+20041,Dickinson,Kansas,KS,38.91,-97.16,Central,700,1150,2900,175
+20017,Brown,Kansas,KS,39.83,-95.57,Northeast,850,1080,2700,165
+20015,Butler,Kansas,KS,37.79,-96.83,South-Central,750,1180,3000,180
+20161,Riley,Kansas,KS,39.25,-96.7,Northeast / Flint Hills,800,1100,2800,170
+20161,Riley,Kansas,KS,39.25,-96.7,Northeast / Flint Hills,800,1100,2800,170
+20041,Dickinson,Kansas,KS,38.9,-97.2,Central,700,1150,2900,175
+20015,Butler,Kansas,KS,37.75,-96.85,South-Central,750,1180,3000,180
+20055,Finney,Kansas,KS,37.98,-100.85,Southwest,450,1450,3250,185
+20055,Finney,Kansas,KS,37.98,-100.85,Southwest,450,1450,3250,185
+20171,Scott,Kansas,KS,38.48,-100.91,West,420,1500,3300,170
+20171,Scott,Kansas,KS,38.48,-100.91,West,420,1500,3300,170
+20175,Seward,Kansas,KS,37.2,-100.85,Southwest,460,1500,3400,185
+20175,Seward,Kansas,KS,37.2,-100.85,Southwest,460,1500,3400,185
+20077,Harper,Kansas,KS,37.29,-98.02,South-Central,690,1250,3100,185
+20077,Harper,Kansas,KS,37.29,-98.02,South-Central,690,1250,3100,185
+20161,Riley,Kansas,KS,39.3,-96.7,Northeast / Flint Hills,800,1100,2800,170
+20161,Riley,Kansas,KS,39.3,-96.7,Northeast / Flint Hills,800,1100,2800,170
+20113,McPherson,Kansas,KS,38.37,-97.65,Central,680,1200,2950,175
+20113,McPherson,Kansas,KS,38.37,-97.65,Central,680,1200,2950,175
+20193,Thomas,Kansas,KS,39.36,-101.05,Northwest,500,1350,3000,160
+20193,Thomas,Kansas,KS,39.36,-101.05,Northwest,500,1350,3000,160
+20055,Finney,Kansas,KS,37.98,-100.85,Southwest,450,1450,3250,185
+20055,Finney,Kansas,KS,37.98,-100.85,Southwest,450,1450,3250,185
+20193,Thomas,Kansas,KS,39.36,-101.05,Northwest,500,1350,3000,160
+20193,Thomas,Kansas,KS,39.36,-101.05,Northwest,500,1350,3000,160
+20175,Seward,Kansas,KS,37.2,-100.85,Southwest,460,1500,3400,185
